@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://conad123456789-coder.github.io/sitemap.xml
